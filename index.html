@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>予定表</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="container">
+  <h1>🌟 私の人生お任せ運命表</h1>
+  
+  <div class="input-form">
+    <input type="text" id="inputTitle" placeholder="タイトル（必須）">
+    <textarea id="inputDesc" placeholder="内容（メモ）"></textarea>
+    <div class="row">
+      <input type="number" id="inputMoney" placeholder="予算（円）">
+      <select id="inputImportance">
+        <option value="1">重要度: ★</option>
+        <option value="2">重要度: ★★</option>
+        <option value="3">重要度: ★★★</option>
+        <option value="4">重要度: ★★★★</option>
+        <option value="5" selected>重要度: ★★★★★</option>
+      </select>
+    </div>
+    <select id="categorySelect">
+      <option value="work">仕事</option>
+      <option value="play">遊び</option>
+      <option value="life">生活</option>
+    </select>
+    <button id="addBtn">タスクを追加する！</button>
+  </div>
+
+  <div class="filter-area">
+    <button class="filter-btn active" data-filter="all">すべて</button>
+    <button class="filter-btn" data-filter="work">仕事</button>
+    <button class="filter-btn" data-filter="play">遊び</button>
+    <button class="filter-btn" data-filter="life">生活</button>
+  </div>
+
+  <div id="cardContainer" class="card-container"></div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
